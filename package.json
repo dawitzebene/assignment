@@ -1,0 +1,9 @@
+{
+  "name": "personal-schedule-management-system",
+  "version": "0.1.0",
+  "description": "Personal Schedule Management System for Software Engineering Tools and Practice",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
